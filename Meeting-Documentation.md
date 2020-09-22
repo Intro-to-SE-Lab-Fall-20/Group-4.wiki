@@ -1,4 +1,5 @@
 # Meetings
+#Start of Sprint1
 ## 08/26/2020.   1:00pm-2:00pm.
 Picked meeting days and times and created a Microsoft Teams group.
 
@@ -11,6 +12,8 @@ Compiled the SRS document by adding our individual contributions and shared our 
 ## 09/02/2020.   1:00pm-1:40pm.
 Finished the SRS document and made plan for git commits, issues, and pull requests.
 
+
+#Start of Sprint 2
 ## 09/09/2020.   1:00pm-1:30pm.
 Created a general plan for Sprint 2, as well as discussed our research on OAuth2 and Django.
 
