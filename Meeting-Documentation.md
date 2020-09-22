@@ -1,4 +1,3 @@
-# Meetings
 
 # Start of Sprint1
 ## 08/26/2020.   1:00pm-2:00pm.
